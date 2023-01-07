@@ -1,2 +1,2 @@
 ### Remote Desktop Clients
-Official releases/nightlies: [GitHub release page](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) and [download website](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
+Official releases/nightlies: [GitHub release page](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip) and [download website](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
